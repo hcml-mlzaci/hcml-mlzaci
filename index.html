@@ -70,37 +70,31 @@ function zobrazSoupisku() {
     apiGet('statistiky', {}, function(statistiky) {
       const kontejner=document.getElementById('soupiska'); kontejner.innerHTML='';
       const profily = {
-            'Šimon Halamka': { cislo: 4, obrazek: 'https://lh3.googleusercontent.com/d/19S1bfw8OZ6gd6wZ51zUwridYYUWqLp6M' },
-           'Wiliam Vrzák': { cislo: 17, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Williama%20Vrz%C3%A1ka.png' },
-            'Patrik Alex Plachý': { cislo: 9, obrazek: 'https://lh3.googleusercontent.com/d/1PRgqP1X13JHUQUnqHE17GRb_6yPYJN64' },
-            'Laura Pláteníková': { cislo: 10, obrazek: 'https://lh3.googleusercontent.com/d/16TAbH3OdOV6ovkueTVtPJAq3GmzCtXI5' },
-            'Josef Vintr': { cislo: 11, obrazek: 'https://lh3.googleusercontent.com/d/1oLS_lmuMxJ8WwqL5xbzOl0_kIpqPMyNQ' },
-            'Lucie Outratová': { cislo: 12, obrazek: 'https://lh3.googleusercontent.com/d/1mc1gV7nRTwmTULSMT83d0RZehK2dmq9L' },
-            'Patrik Drozda': { cislo: 13, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20HC%20Mari%C3%A1nsk%C3%A9%20L%C3%A1zn%C4%9B%20%2313.png' },
-            'Alexander Bolonin': { cislo: 14, obrazek: 'https://lh3.googleusercontent.com/d/1vPpFoTg3AFXF9R_y3PCQyWV4y51WGLzn' },
-            'Jan Candra': { cislo: 16, obrazek: 'https://lh3.googleusercontent.com/d/1WLhEqS9S-QbQbSqmQiIc5vqzwB83IYBu' },
-            'Veronika Candrová': { cislo: 18, obrazek: 'https://lh3.googleusercontent.com/d/1lILOSdYytax6a9Ep6cSmJAnufwy0AW9h' },
-        'Patrik Lüley': { cislo: 20, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Patrika%20L%C3%BCleye%20s%20Bauerem.png' },
-            'Filip Alexa': { cislo: 21, obrazek: 'https://lh3.googleusercontent.com/d/1IRoP-G8GektICeVqjr1Yd9_tpLwW7PqE' },
-           
-            'Antonín Alexa': { cislo: 25, obrazek: 'https://lh3.googleusercontent.com/d/15JGmBYY3Q4E7iFtET7amvOlspKWQZ2qZ' },
-            'Tomáš Petrák': { cislo: 39, obrazek: 'https://lh3.googleusercontent.com/d/1kueJEJbzzIx9iBsMFgzmAocIqNntedXB' },
-            
-           'Hugo Kavina': { cislo: 45, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Hugo%20Kaviny%20s%20lv%C3%AD%C4%8D%C3%ADm%20erbem.png' },
-            'Tobiáš Polák': { cislo: 46, obrazek: 'https://lh3.googleusercontent.com/d/1PCqUoo4nO2ERPFM8JCQBocgn14smfXH8' },
-           'Šimon Matoušek': { cislo: 47, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20%C5%A0imona%20Matou%C5%A1ka%20%2347.png' },
-     'Enzo Tichý': { cislo: 97, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Enza%20Tich%C3%A9ho%20%2397.png' },
-
+          
+'Šimon Halamka': { cislo: 4, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Brank%C3%A1%C5%99sk%C3%A1%20karta%20%C5%A0imona%20Halamky%20%234.png' },
+'Wiliam Vrzák': { cislo: 17, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Williama%20Vrz%C3%A1ka.png' },
+'Patrik Alex Plachý': { cislo: 9, obrazek: 'https://lh3.googleusercontent.com/d/1PRgqP1X13JHUQUnqHE17GRb_6yPYJN64' },
+'Laura Pláteníková': { cislo: 10, obrazek: 'https://lh3.googleusercontent.com/d/16TAbH3OdOV6ovkueTVtPJAq3GmzCtXI5' },
+'Josef Vintr': { cislo: 11, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Josefa%20Vintra%20%2311.png' },
+'Lucie Outratová': { cislo: 12, obrazek: 'https://lh3.googleusercontent.com/d/1mc1gV7nRTwmTULSMT83d0RZehK2dmq9L' },
+'Patrik Drozda': { cislo: 13, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20HC%20Mari%C3%A1nsk%C3%A9%20L%C3%A1zn%C4%9B%20%2313.png' },
+'Alexander Bolonin': { cislo: 14, obrazek: 'https://lh3.googleusercontent.com/d/1vPpFoTg3AFXF9R_y3PCQyWV4y51WGLzn' },
+'Jan Candra': { cislo: 16, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Jana%20Candry%20%2316.png' },
+'Veronika Candrová': { cislo: 18, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Veroniky%20Candrov%C3%A9%20%2318.png' },
+'Patrik Lüley': { cislo: 20, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Patrika%20L%C3%BCleye%20s%20Bauerem.png' },
+'Filip Alexa': { cislo: 21, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Neonov%C3%BD%20hokejov%C3%BD%20plak%C3%A1t%20Filipa%20Alexy.png' },
+'Antonín Alexa': { cislo: 25, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Anton%C3%ADna%20Alexy%20%2325.png' },
+'Tomáš Petrák': { cislo: 39, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Tom%C3%A1%C5%A1e%20Petr%C3%A1ka%20%2339.png' },
+'Hugo Kavina': { cislo: 45, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Hugo%20Kaviny%20s%20lv%C3%AD%C4%8D%C3%ADm%20erbem.png' },
+'Tobiáš Polák': { cislo: 46, obrazek: 'https://lh3.googleusercontent.com/d/1PCqUoo4nO2ERPFM8JCQBocgn14smfXH8' },
+'Šimon Matoušek': { cislo: 47, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20%C5%A0imona%20Matou%C5%A1ka%20%2347.png' },
+'Enzo Tichý': { cislo: 97, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Enza%20Tich%C3%A9ho%20%2397.png' },
 'Vojtěch Matoušek': { cislo: 77, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Vojt%C4%9Bcha%20Matou%C5%A1ka.png' },
-
 'Timur Jerašov': { cislo: 41, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Timur%20Jera%C5%A1ov%20%2341.png' },
-
 'Valentin Vrzák': { cislo: 23, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Valent%C3%ADna%20Vrz%C3%A1ka-vesm.png' },
-
 'Patrik Vojáček': { cislo: 88, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%BD%20plak%C3%A1t%20Patrika%20Voj%C3%A1%C4%8Dka%20%2388.png' },
-           
-            
-           'Matěj Lüley': { cislo: 6, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Mat%C4%9Bje%20L%C3%BAleye%20%236.png' },
+'Matěj Lüley': { cislo: 6, obrazek: 'https://hcml-mlzaci.github.io/hcml-mlzaci/Hokejov%C3%A1%20karta%20Mat%C4%9Bje%20L%C3%BAleye%20%236.png' },
+
           };
       hraci.forEach(function(hrac) {
         const jmeno=String(hrac.jmeno||'').trim(), profil=profily[jmeno];
