@@ -1031,5 +1031,98 @@
       "body": 0,
       "trestneMinuty": 0
     }
+  ],
+  "10": [
+    {
+      "jmeno": "Patrik Vojáček",
+      "goly": 6,
+      "asistence": 1,
+      "body": 7,
+      "trestneMinuty": 0
+    },
+    {
+      "jmeno": "Patrik Drozda",
+      "goly": 0,
+      "asistence": 1,
+      "body": 1,
+      "trestneMinuty": 0
+    },
+    {
+      "jmeno": "Matěj Lüley",
+      "goly": 0,
+      "asistence": 2,
+      "body": 2,
+      "trestneMinuty": 2
+    },
+    {
+      "jmeno": "Valentin Vrzák",
+      "goly": 0,
+      "asistence": 0,
+      "body": 0,
+      "trestneMinuty": 0
+    },
+    {
+      "jmeno": "Šimon Matoušek",
+      "goly": 0,
+      "asistence": 0,
+      "body": 0,
+      "trestneMinuty": 0
+    },
+    {
+      "jmeno": "Hugo Kavina",
+      "goly": 0,
+      "asistence": 1,
+      "body": 1,
+      "trestneMinuty": 0
+    },
+    {
+      "jmeno": "Jan Candra",
+      "goly": 2,
+      "asistence": 0,
+      "body": 2,
+      "trestneMinuty": 0
+    },
+    {
+      "jmeno": "Patrik Lüley",
+      "goly": 1,
+      "asistence": 1,
+      "body": 2,
+      "trestneMinuty": 0
+    },
+    {
+      "jmeno": "Vojtěch Matoušek",
+      "goly": 0,
+      "asistence": 0,
+      "body": 0,
+      "trestneMinuty": 0
+    },
+    {
+      "jmeno": "Wiliam Vrzák",
+      "goly": 0,
+      "asistence": 0,
+      "body": 0,
+      "trestneMinuty": 0
+    },
+    {
+      "jmeno": "Lucie Outratová",
+      "goly": 1,
+      "asistence": 0,
+      "body": 1,
+      "trestneMinuty": 2
+    },
+    {
+      "jmeno": "Enzo Tichý",
+      "goly": 0,
+      "asistence": 0,
+      "body": 0,
+      "trestneMinuty": 0
+    },
+    {
+      "jmeno": "Laura Pláteníková",
+      "goly": 0,
+      "asistence": 0,
+      "body": 0,
+      "trestneMinuty": 0
+    }
   ]
 }
