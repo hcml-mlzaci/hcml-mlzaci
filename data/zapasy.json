@@ -93,10 +93,10 @@
     "id": "10",
     "datum": "2026-12-06",
     "souper": "HC METEOR TŘEMOŠNÁ B",
-    "vysledekHCML": "",
-    "vysledekSouper": "",
+    "vysledekHCML": 10,
+    "vysledekSouper": 11,
     "cas": "09:29",
-    "stav": "Plánováno",
+    "stav": "Odehráno",
     "misto": "Venku"
   }
 ]
