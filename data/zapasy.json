@@ -98,5 +98,25 @@
     "cas": "09:29",
     "stav": "Odehráno",
     "misto": "Venku"
+  },
+  {
+    "id": "11",
+    "datum": "2026-12-13",
+    "souper": "HC KLATOVY B",
+    "vysledekHCML": "",
+    "vysledekSouper": "",
+    "cas": "12:15",
+    "stav": "Plánováno",
+    "misto": "Doma"
+  },
+  {
+    "id": "12",
+    "datum": "2026-12-13",
+    "souper": "HC KLATOVY B",
+    "vysledekHCML": "",
+    "vysledekSouper": "",
+    "cas": "12:15",
+    "stav": "Plánováno",
+    "misto": "Doma"
   }
 ]
