@@ -103,10 +103,10 @@
     "id": "11",
     "datum": "2026-12-13",
     "souper": "HC Klatovy B",
-    "vysledekHCML": "",
-    "vysledekSouper": "",
+    "vysledekHCML": 1,
+    "vysledekSouper": 13,
     "cas": "12:15",
-    "stav": "Plánováno",
+    "stav": "Odehráno",
     "misto": "Doma"
   }
 ]
