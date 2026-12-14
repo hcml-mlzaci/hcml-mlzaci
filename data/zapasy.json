@@ -108,5 +108,15 @@
     "cas": "12:15",
     "stav": "Odehráno",
     "misto": "Doma"
+  },
+  {
+    "id": "12",
+    "datum": "2026-12-19",
+    "souper": "HC Rokycany zs",
+    "vysledekHCML": "",
+    "vysledekSouper": "",
+    "cas": "11:00",
+    "stav": "Plánováno",
+    "misto": "Venku"
   }
 ]
