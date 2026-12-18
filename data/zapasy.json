@@ -108,5 +108,15 @@
     "cas": "12:15",
     "stav": "Odehráno",
     "misto": "Doma"
+  },
+  {
+    "id": "12",
+    "datum": "2027-01-02",
+    "souper": "HC Domažlice",
+    "vysledekHCML": "",
+    "vysledekSouper": "",
+    "cas": "10:00",
+    "stav": "Plánováno",
+    "misto": "Venku"
   }
 ]
